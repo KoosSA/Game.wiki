@@ -19,7 +19,7 @@
 # Controls
 This chapter list the controls for the material editor application.
 
-The controls can be split into two distinct categories according to the respective input state currently activated.
+The controls can be split into two distinct categories according to the respective [input state](https://github.com/KoosSA/Game/wiki/The-Engine#input-states) currently activated.
 ## Game input state controls
 ### General controls
 * Force quit application:  `LEFT_CTRL + LEFT_ALT + Q`
