@@ -5,6 +5,7 @@
 *Currently (as of version 0.0.1), this editor only serves as a rendering demo for the engine.*
 
 
+
 # Current features
 **Current features include:**
 1. Selecting and rendering different models
@@ -13,12 +14,14 @@
 4. Two input states (Game like movement & GUI input) *-See controls-*
 5. A transform editor for moving models around the world
 
+
+
 # Controls
 This chapter list the controls for the material editor application.
 
 The controls can be split into two distinct categories according to the respective input state currently activated.
-## In Game input state
-### Game state controls
+## Game input state controls
+### General controls
 * Force quit application:  `LEFT_CTRL + LEFT_ALT + Q`
 * Switch to GUI state: `RIGHT_SHIFT`
 ### Camera movement
