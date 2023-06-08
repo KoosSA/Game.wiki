@@ -11,3 +11,10 @@ This input state has no effect and only allows the force quit command (`LEFT_CTR
 The game input state is the most complex input state as well as the state that the developer must add actions to. This state handles all gameplay related inputs such as interactions, camera movement, etc. These actions are added as events and are executed in the order of creation. These events include the interfaces that can be found [here](https://github.com/KoosSA/Game/tree/master/Client/src/main/java/client/io/input/receivers/handlers). Of these I prefer to use the [IGeneralInputHandler](https://github.com/KoosSA/Game/blob/master/Client/src/main/java/client/io/input/receivers/handlers/IGeneralInputHandler.java) but tjis is just personal preference.
 ### Gui state
 The gui input state pass all inputs to the NiftyGui library for handeling. Just note that custom input events such as the ones described in the Game state above, will not work. Therefor all interaction should be done via the GUI.
+## Timer events
+Timer events are registered through the custom Timer class by calling one of three methods depending on the frequency of the required task. New tasks can be registered from everywhere in the codebase but will only execute if a valid Timer instance is running.
+
+**Timer frequencies:**
+* Once off: `registerNewOnceOffEventMillis(long timeToCompletionMillis, ITimedEvent event)`
+* Repeat for 'n' times: `registerNewRepeatEventMillis(long timeToCompletionMillis, int amountOfRepeats, ITimedEvent event)`
+* Repeat indefinitely: `registerNewInfiniteRepeatEventMillis(long timeToCompletionMillis, int amountOfRepeats, ITimedEvent event)`
