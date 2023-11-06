@@ -24,7 +24,7 @@ Timer events are registered through the custom Timer class by calling one of thr
 Logic events describe a core engine functionality. As of this moment there is IInputHandler, IResizeHandler, IDisposeHandler, IUpdateHandler. Any class can subscribe to these events by calling the register function pertaining to the specific event if the class implements the corresponding Handler interface. The methods added to these classes are then automatically called from the main game loop when applicable etc. `dispose()` on the disposal of the program and `onResize(int width, int height)` on any window resize event.
 
 **Events handles**
-[IInputHandler](https://github.com/KoosSA/Game/blob/master/Client/src/main/java/client/io/input/receivers/handlers/IInputHandler.java) `handleInput(Input input, float deltaTime)` Process input events here.
+* [IInputHandler](https://github.com/KoosSA/Game/blob/master/Client/src/main/java/client/io/input/receivers/handlers/IInputHandler.java) `handleInput(Input input, float deltaTime)` Process input events here.
 * [IResizeHandler](https://github.com/KoosSA/Game/blob/master/Client/src/main/java/client/logic/internalEvents/IResizeHandler.java) `onResize(int width, int height)` Handle window resize events here.
 * [IDisposeHandler](https://github.com/KoosSA/Game/blob/master/Client/src/main/java/client/logic/internalEvents/IDisposeHandler.java) `dispose()` Dispose objects here. Called on program stop.
 * [IUpdateHandler](https://github.com/KoosSA/Game/blob/master/Client/src/main/java/client/logic/internalEvents/IUpdateHandler.java) `update(float delta)` Called every frame while the object is registered as an IUpdateHandler.
