@@ -20,7 +20,7 @@ Timer events are registered through the custom Timer class by calling one of thr
 * Repeat for 'n' times: `registerNewRepeatEventMillis(long timeToCompletionMillis, int amountOfRepeats, ITimedEvent event)`
 * Repeat indefinitely: `registerNewInfiniteRepeatEventMillis(long timeToCompletionMillis, int amountOfRepeats, ITimedEvent event)`
 
-##Logic events
+## Logic events
 Logic events describe a core engine functionality. As of this moment there is IInputHandler, IResizeHandler, IDisposeHandler, IUpdateHandler. Any class can subscribe to these events by calling the register function pertaining to the specific event if the class implements the corresponding Handler interface. The methods added to these classes are then automatically called from the main game loop when applicable etc. `dispose()` on the disposal of the program and `onResize(int width, int height)` on any window resize event.
 
 **Events handles**
